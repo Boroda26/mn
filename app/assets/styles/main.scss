@@ -1,0 +1,31 @@
+input,
+textarea {
+  @apply border border-gray-300 rounded-md py-2 px-3 text-sm focus:outline-none focus:border-gray-400;
+  &[type="text"] {
+    @apply w-full;
+  }
+}
+label {
+  @apply block mb-1;
+}
+
+button {
+  @apply block border border-gray-200 bg-gray-100 hover:bg-gray-200/70 rounded py-2 px-3 text-sm;
+  &:disabled {
+    @apply opacity-50 pointer-events-none;
+  }
+  &.danger {
+    @apply text-red-600;
+  }
+}
+
+dialog {
+  @apply fixed mt-[100px] mx-auto border-gray-200 p-6 rounded w-[500px];
+  &::backdrop {
+    @apply bg-gray-500/50;
+  }
+}
+
+a:hover {
+  @apply text-gray-500 underline;
+}
