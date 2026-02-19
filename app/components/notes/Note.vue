@@ -7,7 +7,7 @@
          <RemoveNote :note="note" />
       </div>
 
-      <div v-for="todo in props.note.todos.slice(0, 3)" :key="todo.id" class="flex items-center gap-2">
+      <div v-for="todo in someTodos" :key="todo.id" class="flex items-center gap-2">
          <label class="flex items-center gap-2">
             <input type="checkbox" v-model="todo.value" :disabled="readonly" />
             <div class="line-clamp-1">
@@ -29,5 +29,9 @@ const props = defineProps({
       type: Boolean,
       default: false
    }
+})
+
+const someTodos = computed(() => {
+   return props.note.todos.slice(0, 3)
 })
 </script>
